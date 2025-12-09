@@ -24,6 +24,7 @@
     </title>
     <link rel="shortcut icon" type="image/x-icon" href="images/favicon.png" />
     <!-- custom CSS -->
+     <link rel="stylesheet" href="css/reviews.css">
     <link href="css/bootstrap.min.css" rel="stylesheet" />
     <link href="css/reset.css" rel="stylesheet" />
     <link href="css/style.css" rel="stylesheet" />
@@ -768,11 +769,28 @@
               Client Say About Us
             </h3>
           </div>
-          <div class="mt-4 client-Box bg-white">
-            <div
-              class="elfsight-app-f2b7122a-1d7e-40c2-9eb9-16ed07ca0343"
-              data-elfsight-app-lazy
-            ></div>
+           <!-- <div class="reviews-wrapper"> -->
+          <div class="reviews-box">
+            <button class="nav-btn" data-btn="prev">&#10094;</button>
+
+            <div class="carousel-track" data-track></div>
+
+            <button class="nav-btn" data-btn="next">&#10095;</button>
+          </div>
+        <!-- </div> -->
+
+        <!-- Popup -->
+        <div id="review-popup" class="popup hide">
+          <div class="popup-card">
+            <button class="close-popup">&times;</button>
+            <div class="popup-content">
+              <h3 data-popup-name></h3>
+              <div data-popup-stars></div>
+              <p data-popup-text></p>
+            </div>
+          </div>
+        </div>
+       
 
             <!-- <div class="owl-carousel owl-theme" id="student-speak">
               <div class="student_item position-relative wow fadeInRight">
@@ -917,6 +935,11 @@
           </div>
         </div>
       </div>
+      <div>
+  
+
+      </div>
+    
     </section>
 
     <section class="uniproEdge position-relative text-center py-3">
@@ -1132,6 +1155,7 @@ Gurugram, Haryana 122002</p>
     </script>
 
     <!-- validationEngine FORM START -->
+     <script src="js/reviews.js"></script>
     <script src="js/form/jquery.validationEngine.js"></script>
     <script src="js/form/jquery.validationEngine-en.js"></script>
     <script src="js/form/script.js"></script>

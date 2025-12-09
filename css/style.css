@@ -270,8 +270,8 @@
 }
 .client-Box {
   width: 950px;
-  margin: 0 auto;
-}
+  margin: 0 auto;}
+/* }
 .section4:after {
   position: absolute;
   content: "";
@@ -282,7 +282,7 @@
   background-size: 100%;
   top: 0;
   left: 6%;
-}
+} */
 .content-content p {
   font-size: 16px;
 }
